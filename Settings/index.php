@@ -159,21 +159,6 @@ include('Common/Templates/head.php');
         <?php endif; ?>
         
         <section class="settings-card">
-            <h3><i class="fa fa-list"></i> Plans/TODO</h3>
-            <p>Items currently planned but not done yet:</p>
-            <ul>
-                <li>Look at teams finals</li>
-                <li>Look at multi-session tournaments</li>
-                <li>Testing</li>
-                <li>Bugfixing</li>
-                <li>Live view for qualifications</li>
-                <li>Live view for finals</li>
-                <li>Hiding of various unused menu items?</li>
-                <li>Translations</li>
-            </ul>
-        </section>
-        
-        <section class="settings-card">
             <h3><i class="fa fa-bug"></i> Feature requests & bugs</h3>
             <p>Have a feature request, bug report, or general suggestion?</p>
             <p>Please send an email to <a href="mailto:ianseo@vester.net">ianseo@vester.net</a> with a description of your request or issue.</p>
